@@ -4,6 +4,14 @@ A dark [Omarchy](https://omarchy.org/) theme inspired by the iconic **Batman** p
 
 ![Batman Theme Preview](preview.png)
 
+### Desktop & Dock
+
+![Batman Theme Desktop and Dock](desktop-preview.png)
+
+### Floating Apps (Folio, About, Battery & Terminal)
+
+![Batman Theme Floating Apps](floating-preview.png)
+
 ### Apps Drawer (`Super + Alt + Space`)
 
 ![Batman Theme Apps Drawer](apps-preview.png)
